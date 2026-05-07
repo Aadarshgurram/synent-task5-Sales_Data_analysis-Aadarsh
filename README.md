@@ -133,3 +133,10 @@ Monthly revenue trends
 Top-selling products
 Profit analysis
 Business insights report
+
+### Author
+Gurram Aadarsh
+B.Tech CSE (AI & ML)
+
+### License
+This project is created for educational and internship purposes.
